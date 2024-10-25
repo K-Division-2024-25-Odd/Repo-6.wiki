@@ -1500,15 +1500,7 @@ div.WordSection1
 
 Task 2 : Write Pugh chart for the 4 alternative designs   shown in figures
 --
-Design   Objectives | Weights | spring | wheel | catapult | scott   russel
-Durability | 5 | (++) | (++) | Datum | (+)
-Portable | 7 | (++) | (++) | Datum | (-)
-Aesthetically   pleasing | 4 | (+) | (++) | Datum | (+)
-Safety | 8 | (+) | (+) | Datum | (--)
-Cost | 8 | (+) | (+) | Datum | (-)
-Score(+) |   | 44 | 48 | 0 | 9
-Score   (-) |   | 0 | 0 | 0 | 31
-Total |   | 44 | 48 | 0 | -22
+
 
 
 
