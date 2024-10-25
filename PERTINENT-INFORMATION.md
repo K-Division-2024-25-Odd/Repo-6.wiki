@@ -67,3 +67,8 @@ Current Applications
 
 Today, ball launching machines are widely used across various sports for training purposes, often found in academies, schools, and personal training setups. They have also been integrated with technology like sensors and software to provide data analytics, helping athletes refine their techniques.
 Overall, the ball launching machine has transformed from a simple mechanical tool into a high-tech training aid, reflecting broader advancements in sports training and technology.
+
+LINKS : 
+https://youtube.com/shorts/V5GIRGIvOIU?si=O828XEfyAyIBcQLd
+https://youtube.com/shorts/k12NL-o7yGE?feature=shared
+https://youtu.be/QEobjrqJoS8?feature=shared
