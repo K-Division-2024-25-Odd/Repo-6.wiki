@@ -69,6 +69,9 @@ Today, ball launching machines are widely used across various sports for trainin
 Overall, the ball launching machine has transformed from a simple mechanical tool into a high-tech training aid, reflecting broader advancements in sports training and technology.
 
 LINKS : 
+
 https://youtube.com/shorts/V5GIRGIvOIU?si=O828XEfyAyIBcQLd
+
 https://youtube.com/shorts/k12NL-o7yGE?feature=shared
+
 https://youtu.be/QEobjrqJoS8?feature=shared
