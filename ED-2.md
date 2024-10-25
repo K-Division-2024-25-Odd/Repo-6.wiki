@@ -416,7 +416,7 @@ div.Section1
 Sr.   No. | Functions   from User Perspective | Functions   from Designer perspective
 -- | -- | --
 1 | To keep it at playstation | sense the ball
-2 | Aesthetically pleasing | initiate launching
+2 | indication of balls launched | initiate launching
 3 | To launch balls | provides the speed with which ball   should be launched
 4 |   | launch 4 balls per min
 5 |   | indicate number of balls launched
