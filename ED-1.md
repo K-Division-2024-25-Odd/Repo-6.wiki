@@ -753,7 +753,7 @@ div.WordSection1
 10 | Indicator | by LED | - | yes | -
 11 | Shooting   sequence | one by   one | - | yes | -
 12 | Launching   of ball in different direction | by   sensing the position of player | - | yes | -
-13 | Dimensions | cuboid   in shape | - | - | yes
+13 | Dimensions | 25in*20in*30in | - | - | yes
 
 
 
