@@ -1,3 +1,8 @@
+NEED STATEMENT:
+
+The purpose of this project is to design and construct a ball-launching machine that utilizes a counter wheel mechanism for precise control of launch angles and distances. By integrating a series of gears and counter wheels, the machine will allow for adjustable settings to accommodate various types of balls and launch parameters.
+
+
 OBJECTIVES -
 
 1.Durability 
