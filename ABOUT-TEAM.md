@@ -1,12 +1,1 @@
-TEAM NO - 06 TOPIC - BALL LAUNCHING MACHINE TEAM MEMBERS :
-|SL.NO | NAMES' | ROLL NUMBERS' | EMAIL IDS' |
-
-| 1 | ANANYA.J.KOTUR | 1155 | [01fe24bec137@kletech.ac.in](mailto:01fe24bec137@kletech.ac.in) |
-
-| 2 | RAKSHITA.M.ACHAR | 1112 | [01fe24bec153@kletech.ac.in](mailto:01fe24bec153@kletech.ac.in) |
-
-| 3 | RONAK.R.BAADKAR | 1158 | [01fe24bec009@kletech.ac.in](mailto:01fe24bec009@kletech.ac.in) |
-
-| 4 | CHINTAPENTA YAGNESH | 1131 | [01fe24bec049@kletech.ac.in](mailto:01fe24bec049@kletech.ac.in) |
-
-| 5 | AJAY SHREEKANT YADAWAD | 1113 | [01fe24bec154@kletech.ac.in](mailto:01fe24bec154@kletech.ac.in) |
+![WhatsApp Image 2024-10-25 at 11 10 49_9713a243](https://github.com/user-attachments/assets/5f3a7506-c0c3-4a0a-89a7-e1ef3a8b5e75)
