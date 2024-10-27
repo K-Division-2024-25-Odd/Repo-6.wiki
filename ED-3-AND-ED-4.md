@@ -1498,7 +1498,7 @@ div.WordSection1
 <!--StartFragment-->
 
 
-Task 2 : Write Pugh chart for the 4 alternative designs   shown in figures
+#  Pugh chart 
 --
 
 
@@ -4626,4 +4626,7 @@ Material   interaction | yes | -
 
 </html>
 
+# FUNCTION CLUSTERING
+
+![WhatsApp Image 2024-10-27 at 20 12 26_18a97b35](https://github.com/user-attachments/assets/54d56010-c614-47b0-8cda-a7aef41eb952)
 
