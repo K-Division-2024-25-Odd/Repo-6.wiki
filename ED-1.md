@@ -429,7 +429,7 @@ div.Section1
 5 | Durability of the machine | good quality | yes | - | -
 6 | Power consumption | 2mA | - | - | yes
 7 | Capacity of the machine to store   balls | 10 balls | - | - | yes
-8 | Budget | <10000 | - | - | yes
+8 | Budget | <10000 rupees | - | - | yes
 9 | Rate of launching the balls per   min | 4 balls/min | - | - | yes
 10 | Indicator | LED | - | yes | -
 11 | Shooting sequence | one by one | - | yes | -
