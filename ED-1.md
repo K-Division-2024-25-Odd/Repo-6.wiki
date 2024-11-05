@@ -433,7 +433,7 @@ div.Section1
 9 | Rate of launching the balls per   min | 4 balls/min | - | - | yes
 10 | Indicator | LED | - | yes | -
 11 | Shooting sequence | one by one | - | yes | -
-12 | Dimensions | 25in*20in*30in | - | - | yes
+12 | Dimensions | 25'' * 20'' * 30'' | - | - | yes
 
 
 
