@@ -430,7 +430,7 @@ div.Section1
 6 | Power consumption | ~2mA | - | - | yes
 7 | Capacity of the machine to store   balls | 10 balls | - | - | yes
 8 | Budget | <4000 rupees | - | - | yes
-9 | Rate of launching the balls per   min | 4 balls/min | - | - | yes
+9 | Rate of launching the balls per   min |~ 4 balls/min | - | - | yes
 10 | Indicator | LED | - | yes | -
 11 | Shooting sequence | one by one | - | yes | -
 12 | Dimensions | ~ 25'' * 20'' * 30'' | - | - | yes
