@@ -1,3 +1,5 @@
+# 5.1 ASSIGN WEIGHTS TO OBJECTIVES 
+
 <html xmlns:o="urn:schemas-microsoft-com:office:office"
 xmlns:w="urn:schemas-microsoft-com:office:word"
 xmlns:m="http://schemas.microsoft.com/office/2004/12/omml"
@@ -638,7 +640,7 @@ href="file:///C:/Users/raksh/AppData/Local/Temp/msohtmlclip1/01/clip_colorscheme
    Name="Smart Link"/>
  </w:LatentStyles>
 </xml><![endif]-->
-<style>
+
 <!--
  /* Font Definitions */
  @font-face
@@ -704,7 +706,7 @@ href="file:///C:/Users/raksh/AppData/Local/Temp/msohtmlclip1/01/clip_colorscheme
 div.WordSection1
 	{page:WordSection1;}
 -->
-</style>
+
 <!--[if gte mso 10]>
 <style>
  /* Style Definitions */
@@ -753,6 +755,9 @@ Cost | 8
 
 <!--EndFragment-->
 </body>
+
+
+
 
 </html>
 
@@ -1397,7 +1402,7 @@ href="file:///C:/Users/raksh/AppData/Local/Temp/msohtmlclip1/01/clip_colorscheme
    Name="Smart Link"/>
  </w:LatentStyles>
 </xml><![endif]-->
-<style>
+
 <!--
  /* Font Definitions */
  @font-face
@@ -1490,7 +1495,7 @@ div.WordSection1
 	mso-font-kerning:1.0pt;
 	mso-ligatures:standardcontextual;
 	mso-fareast-language:EN-US;}
-</style>
+
 <![endif]-->
 </head>
 
@@ -1498,8 +1503,9 @@ div.WordSection1
 <!--StartFragment-->
 
 
-#  Pugh chart 
---
+# 5.2 PUGH CHART
+
+
 
 
 
@@ -2149,7 +2155,7 @@ href="file:///C:/Users/raksh/AppData/Local/Temp/msohtmlclip1/01/clip_colorscheme
    Name="Smart Link"/>
  </w:LatentStyles>
 </xml><![endif]-->
-<style>
+
 <!--
  /* Font Definitions */
  @font-face
@@ -2215,9 +2221,9 @@ href="file:///C:/Users/raksh/AppData/Local/Temp/msohtmlclip1/01/clip_colorscheme
 div.WordSection1
 	{page:WordSection1;}
 -->
-</style>
+
 <!--[if gte mso 10]>
-<style>
+
  /* Style Definitions */
  table.MsoNormalTable
 	{mso-style-name:"Table Normal";
@@ -2242,7 +2248,7 @@ div.WordSection1
 	mso-font-kerning:1.0pt;
 	mso-ligatures:standardcontextual;
 	mso-fareast-language:EN-US;}
-</style>
+
 <![endif]-->
 </head>
 
@@ -3001,7 +3007,7 @@ href="file:///C:\Users\ANANYA~1\AppData\Local\Temp\msohtmlclip1\01\clip_colorsch
   <w:LsdException Locked="false" Priority="39" QFormat="true" Name="TOC Heading"/>
  </w:LatentStyles>
 </xml><![endif]-->
-<style>
+
 <!--
  /* Font Definitions */
  @font-face
@@ -3064,7 +3070,7 @@ href="file:///C:\Users\ANANYA~1\AppData\Local\Temp\msohtmlclip1\01\clip_colorsch
 div.Section1
 	{page:Section1;}
 -->
-</style>
+
 <!--[if gte mso 10]>
 <style>
  /* Style Definitions */
@@ -3093,7 +3099,7 @@ div.Section1
 	mso-hansi-theme-font:minor-latin;
 	mso-bidi-font-family:"Times New Roman";
 	mso-bidi-theme-font:minor-bidi;}
-</style>
+
 <![endif]-->
 </head>
 
@@ -3742,7 +3748,7 @@ href="file:///C:/Users/raksh/AppData/Local/Temp/msohtmlclip1/01/clip_colorscheme
    Name="Smart Link"/>
  </w:LatentStyles>
 </xml><![endif]-->
-<style>
+
 <!--
  /* Font Definitions */
  @font-face
@@ -3808,9 +3814,9 @@ href="file:///C:/Users/raksh/AppData/Local/Temp/msohtmlclip1/01/clip_colorscheme
 div.WordSection1
 	{page:WordSection1;}
 -->
-</style>
+
 <!--[if gte mso 10]>
-<style>
+
  /* Style Definitions */
  table.MsoNormalTable
 	{mso-style-name:"Table Normal";
@@ -3835,7 +3841,7 @@ div.WordSection1
 	mso-font-kerning:1.0pt;
 	mso-ligatures:standardcontextual;
 	mso-fareast-language:EN-US;}
-</style>
+
 <![endif]-->
 </head>
 
@@ -4497,7 +4503,7 @@ href="file:///C:/Users/raksh/AppData/Local/Temp/msohtmlclip1/01/clip_colorscheme
    Name="Smart Link"/>
  </w:LatentStyles>
 </xml><![endif]-->
-<style>
+
 <!--
  /* Font Definitions */
  @font-face
@@ -4563,9 +4569,9 @@ href="file:///C:/Users/raksh/AppData/Local/Temp/msohtmlclip1/01/clip_colorscheme
 div.WordSection1
 	{page:WordSection1;}
 -->
-</style>
+
 <!--[if gte mso 10]>
-<style>
+
  /* Style Definitions */
  table.MsoNormalTable
 	{mso-style-name:"Table Normal";
@@ -4590,8 +4596,11 @@ div.WordSection1
 	mso-font-kerning:1.0pt;
 	mso-ligatures:standardcontextual;
 	mso-fareast-language:EN-US;}
-</style>
+
 <![endif]-->
+
+# 5.3 JUSTIFICATION FOR GIVEN CODE
+
 </head>
 
 <body lang=EN-IN style='tab-interval:36.0pt;word-wrap:break-word'>
@@ -5240,7 +5249,7 @@ href="file:///C:/Users/raksh/AppData/Local/Temp/msohtmlclip1/01/clip_colorscheme
    Name="Smart Link"/>
  </w:LatentStyles>
 </xml><![endif]-->
-<style>
+
 <!--
  /* Font Definitions */
  @font-face
@@ -5306,9 +5315,9 @@ href="file:///C:/Users/raksh/AppData/Local/Temp/msohtmlclip1/01/clip_colorscheme
 div.WordSection1
 	{page:WordSection1;}
 -->
-</style>
+
 <!--[if gte mso 10]>
-<style>
+
  /* Style Definitions */
  table.MsoNormalTable
 	{mso-style-name:"Table Normal";
@@ -5333,7 +5342,7 @@ div.WordSection1
 	mso-font-kerning:1.0pt;
 	mso-ligatures:standardcontextual;
 	mso-fareast-language:EN-US;}
-</style>
+
 <![endif]-->
 </head>
 
@@ -5341,19 +5350,19 @@ div.WordSection1
 <!--StartFragment-->
 
 
-Subsystem   1 | Subsystem   2 | Subsystem   3
+Subsystem   1 (BALL HANDLING UNIT) | Subsystem   2 (INTERFACE UNIT) | Subsystem   3 (USER INPUT UNIT)
 -- | -- | --
 Spatial   interaction | - | -
 Data   interaction | yes | -
 Material   interaction | yes | -
   |   |  
   |   |  
-Subsystem   2 | Subsystem   1 | Subsystem   3
+Subsystem   2 (INTERFACE UNIT) | Subsystem   1 (BALL HANDLING UNIT) | Subsystem   3 (USER INPUT UNIT)
 Spatial   interaction | - | yes
 Data   interaction | yes | -
 Material   interaction | - | -
   |   |  
-Subsystem   3 | Subsystem   1 | Subsystem   2
+Subsystem   3 (USER INPUT UNIT) | Subsystem   1(BALL HANDLING UNIT) | Subsystem   2 (INTERFACE UNIT)
 Spatial   interaction | - | yes
 Data   interaction | - | yes
 Material   interaction | - | -
@@ -5375,7 +5384,7 @@ Material   interaction | - | -
 
 </html>
 
-# FUNCTION CLUSTERING
+# 5.4 FUNCTION CLUSTERING
 
 ![Screenshot (53)](https://github.com/user-attachments/assets/9f64de16-e4a4-41f3-90a1-2826e3031270)
 
