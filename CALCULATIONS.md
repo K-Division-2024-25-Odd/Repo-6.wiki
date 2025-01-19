@@ -61,7 +61,7 @@ td
 <body link=blue vlink=purple>
 
 
-Consumables | Specification   as per BOM | Qty | Length (cm) | Width (cm) | Thickness (m) | Diameter (mm) | Volume (cm³) | Mass(kg) | Unit Embodied   Energy (MJ/kg)
+Consumables | Specification   as per BOM | Qty | Length (cm) | Width (cm) | Thickness (m)| Diameter (mm) | Volume (cm³)| Mass(kg) | Unit Embodied   Energy (MJ/kg)
 -- | -- | -- | -- | -- | -- | -- | -- | -- | --
 Acrylic base | 23*35cm | 1 | 23 | 35 | 0.005 |   | 805 | 0.95 | 113.99
 PVC pipe connector | PVC | 14 |   | 7.5 |   | 75 | 88.36 | 0.1237 | 9.52
