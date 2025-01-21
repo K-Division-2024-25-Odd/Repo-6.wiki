@@ -85,7 +85,7 @@ Acrylic wheel support | 0.15*0.03*0.005 | 1 | 0.15 | 0.03 | 0.005 | NA | 2.09*10
 
 </html>
 
-# TORQUE CALCULATION
+# TORQUE CALCULATION AND MSBS CALCULATIONS
 
 ![WhatsApp Image 2025-01-15 at 12 00 03_2f9087e6](https://github.com/user-attachments/assets/32371c93-a2f3-49a7-bc6f-ff38c42847d4)
 
