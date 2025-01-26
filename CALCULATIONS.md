@@ -46,12 +46,12 @@ td
 	mso-protection:locked visible;
 	white-space:nowrap;
 	mso-rotate:0;}
-.xl65
+.xl63
 	{font-weight:700;
 	text-align:center;
 	vertical-align:top;
 	border:.5pt solid windowtext;}
-.xl66
+.xl64
 	{vertical-align:middle;
 	white-space:normal;}
 -->
@@ -63,8 +63,8 @@ td
 
 Consumables | Specification   as per BOM | Qty | Length (cm) | Width (cm) | Thickness (m) | Diameter (mm) | Volume (cm³) | Mass(kg) | Unit Embodied   Energy (MJ/kg)
 -- | -- | -- | -- | -- | -- | -- | -- | -- | --
-Acrylic base | 23*35cm | 1 | 23 | 35 | 0.005 | NA  | 805 | 0.95 | 113.99
-PVC pipe connector | PVC | 14 | 1  | 7.5 |  NA | 75 | 88.36 | 0.1237 | 9.52
+Acrylic base | 23*35cm | 1 | 23 | 35 | 0.005 |   | 805 | 0.95 | 113.99
+PVC pipe connector | PVC | 14 |   | 7.5 |   | 75 | 88.36 | 0.1237 | 9.52
 Acrylic cylinder | 10*0.002*75 | 2 | 10 | NA | 0.002 | 75 | 441.79 | 0.5213 | 62.56
 Nylon rods motor support | 14*20* | 2 | 14 | NA | NA | 20 | 87.96 | 0.1012 | 11.13
 Nylon Rod container support | 33*20* | 1 | 33 | NA | NA | 20 | 103.67 | 0.1192 | 13.11
@@ -76,7 +76,7 @@ toy servo motor | NA | 1 | NA | NA | NA | NA | NA | 0.05 | 4.86
 dc motor | NA | 2 | NA | NA | NA | NA | NA | 0.02 | 34.2
 container    acrylic | 13*12*0.004 | 1 | 13 | 12 | 0.004 | NA | 0.0000624 | 0.0735 | 8.82
 Nylon Rod container support | 33*20* | 1 | 33 | NA | NA | 20 | 103.67 | 0.1192 | 13.11
-Wheels | NA | 2 | NA | NA | 0.025 | 0.12 | 0.0001414 | 0.1696 | 28.84
+Wheels | NA | 2 | NA | NA | 0.059 | 0.07 | 227.08805 | 0.408 | 44.88
 Acrylic wheel support | 0.15*0.03*0.005 | 1 | 0.15 | 0.03 | 0.005 | NA | 2.09*10^-5 | 0.0249 | 2.99
 
 
@@ -84,8 +84,3 @@ Acrylic wheel support | 0.15*0.03*0.005 | 1 | 0.15 | 0.03 | 0.005 | NA | 2.09*10
 </body>
 
 </html>
-
-# TORQUE CALCULATION AND MSBS CALCULATIONS
-
-![WhatsApp Image 2025-01-15 at 12 00 03_2f9087e6](https://github.com/user-attachments/assets/32371c93-a2f3-49a7-bc6f-ff38c42847d4)
-
